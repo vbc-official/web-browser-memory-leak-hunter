@@ -1,0 +1,17 @@
+{
+  "name": "web-browser-memory-leak-hunter",
+  "displayName": "Hunting Detached DOM Nodes and Event Listener Memory Leaks (Truy tìm Detached DOM Nodes và Rò rỉ Bộ nhớ Event Listener)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/web-browser-memory-leak-hunter",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hunting Detached DOM Nodes and Event Listener Memory Leaks | Truy tìm Detached DOM Nodes và Rò rỉ Bộ nhớ Event Listener - Phát hiện và loại bỏ rò rỉ bộ nhớ trên trình duyệt bằng Chrome",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply web-browser-memory-leak-hunter (Truy tìm Detached DOM Nodes và Rò rỉ Bộ nhớ Event Listener) to my current task",
+    "Validate inputs and checklist for web-browser-memory-leak-hunter"
+  ]
+}
